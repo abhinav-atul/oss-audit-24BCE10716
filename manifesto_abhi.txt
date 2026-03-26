@@ -1,0 +1,25 @@
+========================================
+  MY OPEN SOURCE MANIFESTO
+  Author : abhi
+  Date   : 26 March 2026
+  Software Audited: Linux Kernel (GPL v2)
+========================================
+
+Every day, I rely on VCL media Player — a piece of software that someone
+built, shared, and refused to lock away. To me, freedom means
+Open-Source. That single word is why the Linux Kernel exists.
+
+Linus Torvalds did not have to share his work. He could have
+kept it proprietary, sold licences, and profited alone.
+Instead, he chose to give it away — and in doing so, he gave
+the world a foundation that powers servers, phones, spacecraft,
+and supercomputers.
+
+I believe in that same spirit. One day, I want to build
+IDE — and when I do, I will share it freely, the way the
+kernel was shared with me. Because open source is not just a
+licence. It is a promise: that knowledge belongs to everyone.
+
+========================================
+  Signed: abhi | 26 March 2026
+========================================
