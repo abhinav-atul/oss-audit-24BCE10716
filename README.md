@@ -1,9 +1,9 @@
 # OSS Audit — Linux Kernel
-**Student Name:** Abhinav Atul
-**Roll Number:** 24BCE10716
-**Course:** Open Source Software (OSS NGMC)
-**Software Audited:** Linux Kernel
-**License:** GNU GPL v2
+- **Student Name:** Abhinav Atul
+- **Roll Number:** 24BCE10716
+- **Course:** Open Source Software (OSS NGMC)
+- **Software Audited:** Linux Kernel
+- **License:** GNU GPL v2
 
 ---
 
